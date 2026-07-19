@@ -1,73 +1,44 @@
-# Welcome to your Lovable project
+# Artful Heaven
 
-## Project info
+<div align="center">
+  <img src="preview.png" alt="Artful Heaven Preview" width="800"/>
+  <br/>
+  <br/>
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-Online-success?style=for-the-badge&logo=vercel)](http://13.60.57.168:4008)
+  [![Status](https://img.shields.io/badge/Status-Building-orange?style=for-the-badge)]()
+  [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
+  [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer)]()
+</div>
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🎨 Overview
 
-**Use Lovable**
+**Artful Heaven** is a premium, UI/UX-heavy digital art and e-commerce platform. It focuses on providing a highly aesthetic, immersive experience for viewing and purchasing high-resolution digital artwork.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+The platform is designed with a mobile-first, responsive grid architecture and leverages Framer Motion for smooth, cinematic animations that elevate the standard of frontend presentation.
 
-Changes made via Lovable will be committed automatically to this repo.
+## ✨ Features
 
-**Use your preferred IDE**
+- **Immersive Gallery Layouts**: Complex grid systems that adapt flawlessly across devices.
+- **Cinematic Animations**: Smooth page transitions and micro-interactions powered by Framer Motion.
+- **Premium Dark Aesthetics**: Curated color palettes designed to make artwork pop.
+- **Optimized Asset Delivery**: Fast loading for high-resolution digital art pieces.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🚀 Live Demo
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The platform is currently hosted and live at: **[http://13.60.57.168:4008](http://13.60.57.168:4008)**
 
-Follow these steps:
+## 🛠️ Technology Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- **Frontend Framework**: React.js
+- **Styling**: Tailwind CSS & Custom UI Design System
+- **Animations**: Framer Motion
+- **Tooling**: Vite
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 👨‍💻 Author
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+**Anshuman Vatsa**
+- Portfolio: [anshumanvatsa-portfolio.vercel.app](https://anshumanvatsa-portfolio.vercel.app)
+- GitHub: [@anshumanvatsa](https://github.com/anshumanvatsa)
