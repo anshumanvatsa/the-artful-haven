@@ -5,7 +5,7 @@
   <br/>
   <br/>
 
-  [![Live Demo](https://img.shields.io/badge/Live_Demo-Online-success?style=for-the-badge&logo=vercel)](http://13.60.57.168:4008)
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-Online-success?style=for-the-badge&logo=vercel)](http://54.79.165.130:4000)
   [![Status](https://img.shields.io/badge/Status-Building-orange?style=for-the-badge)]()
   [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
   [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer)]()
@@ -28,7 +28,7 @@ The platform is designed with a mobile-first, responsive grid architecture and l
 
 ## 🚀 Live Demo
 
-The platform is currently hosted and live at: **[http://13.60.57.168:4008](http://13.60.57.168:4008)**
+The platform is currently hosted and live at: **[http://54.79.165.130:4000](http://54.79.165.130:4000)**
 
 ## 🛠️ Technology Stack
 
